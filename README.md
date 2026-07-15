@@ -1,7 +1,7 @@
 
 ![comfy-photo](https://github.com/thezveroboy/ComfyUI-ImageBlendAdvanceZveroboy/blob/main/img.jpg)
 
-#English
+# English
 
 This repository is a standalone fork of the `ImageBlendAdvanceV3` node from the extensive [ComfyUI_LayerStyle](https://github.com/chflame163/ComfyUI_LayerStyle) package. All external dependencies have been stripped from the node itself, making it completely independent.
 
@@ -24,7 +24,7 @@ This approach solves multiple problems:
 
 -------------------------------------
 
-#Русский
+# Русский
 
 Этот репозиторий представляет собой автономный форк ноды `ImageBlendAdvanceV3` из обширного пакета [ComfyUI_LayerStyle](https://github.com/chflame163/ComfyUI_LayerStyle). Все внешние зависимости были удалены из самой ноды, что делает её полностью независимой.
 
